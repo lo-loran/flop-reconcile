@@ -1,0 +1,11 @@
+{
+  "name": "flop-reconcile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only reconciliation of FLOP Testnet compute channels, fees and Agent vouchers",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "@polkadot/api": "^17.0.2" }
+}

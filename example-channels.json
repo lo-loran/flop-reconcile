@@ -1,0 +1,73 @@
+{
+ "source": "invented data, not real channels",
+ "data": [
+  {
+   "channelId": "0xa1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+   "agent": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+   "miner": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+   "status": "settled",
+   "paymentStatus": "PAID",
+   "escrow": "1000000000000000000",
+   "openedBlock": 1000000,
+   "statusBlockNumber": 1000100,
+   "minerPaid": "850000000000000000",
+   "aggregateGn": 5000
+  },
+  {
+   "channelId": "0xa2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+   "agent": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+   "miner": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+   "status": "settled",
+   "paymentStatus": "PAID",
+   "escrow": "500000000000000000",
+   "openedBlock": 1100000,
+   "statusBlockNumber": 1100100,
+   "minerPaid": "425000000000000000",
+   "aggregateGn": 2000
+  },
+  {
+   "channelId": "0xb1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1",
+   "agent": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+   "miner": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+   "status": "timedout",
+   "paymentStatus": "REFUNDED",
+   "escrow": "1000000000000000000",
+   "openedBlock": 1200000,
+   "statusBlockNumber": 1200100
+  },
+  {
+   "channelId": "0xc1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1",
+   "agent": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+   "miner": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+   "status": "open",
+   "paymentStatus": "LOCKED",
+   "escrow": "250000000000000000",
+   "openedBlock": 1300000,
+   "statusBlockNumber": 1300000
+  },
+  {
+   "channelId": "0xd1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1",
+   "agent": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+   "miner": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+   "status": "settled",
+   "paymentStatus": "PAID",
+   "escrow": "500000000000000000",
+   "openedBlock": 1600000,
+   "statusBlockNumber": 1600100,
+   "minerPaid": "425000000000000000",
+   "aggregateGn": 2500
+  },
+  {
+   "channelId": "0xd2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2",
+   "agent": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+   "miner": "5FHneW46xGXgs5mUiveU4sbTyGBzmstUspZC92UhjJM694ty",
+   "status": "settled",
+   "paymentStatus": "PAID",
+   "escrow": "500000000000000000",
+   "openedBlock": 1700000,
+   "statusBlockNumber": 1700100,
+   "minerPaid": "425000000000000000",
+   "aggregateGn": 4000
+  }
+ ]
+}
